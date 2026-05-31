@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curiosity Clinic · Rahul Gaiba, MD</title>
+  <meta name="description" content="Curiosity Clinic: a structured research platform for medical residents and students. PICO framework, study design matching, team task tracking, and conference-deadline-aware timelines.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root {
+      --accent:    var(--purple);
+      --accent-bg: var(--purple-bg);
+      --accent-bd: var(--purple-bd);
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <nav class="site-nav" aria-label="Site navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">&larr; Rahul Gaiba, MD</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu" role="list">
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#who">Who it&rsquo;s for</a></li>
+        <li><a href="#links">Links</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ── Hero ──────────────────────────────────────────────────────────── -->
+    <header class="project-hero">
+      <div class="container">
+        <div class="project-hero-inner">
+          <div class="project-hero-text reveal">
+            <div class="project-type-badge">Research Platform &middot; SaaS</div>
+            <h1>Curiosity<br>Clinic</h1>
+            <p class="lead">A structured research platform for medical residents and students: from clinical observation to complete study plan. PICO framework builder, defensible study design matching, team task tracking, and conference-deadline-aware research timelines.</p>
+            <blockquote style="border-left:3px solid var(--accent-bd); padding-left:var(--s5); margin:var(--s5) 0 var(--s6); font-family:var(--font-serif); font-style:italic; color:var(--txt-2); font-size:var(--fs-base);">
+              &ldquo;In the field of observation, chance favors only the prepared mind.&rdquo;<br>
+              <cite style="font-style:normal; font-size:var(--fs-xs); font-family:var(--font-mono); color:var(--txt-3);">&ndash; Louis Pasteur</cite>
+            </blockquote>
+            <div class="hero-actions">
+              <a href="https://curiosityclinic.co" class="btn btn-primary" target="_blank" rel="noopener">Visit Platform &rarr;</a>
+              <a href="https://clientdev.curiosityclinic.co/dashboard" class="btn btn-ghost" target="_blank" rel="noopener">Dashboard (dev)</a>
+            </div>
+          </div>
+
+          <!-- Workflow illustration -->
+          <figure class="project-hero-fig reveal" aria-label="Research workflow diagram">
+            <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:var(--r-lg); padding:var(--s5) var(--s6); box-shadow:var(--sh); max-width:380px; width:100%;">
+              <p style="font-family:var(--font-mono); font-size:var(--fs-xs); font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--txt-3); margin-bottom:var(--s5);">Research workflow</p>
+              <svg viewBox="0 0 310 220" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;" aria-hidden="true">
+                <!-- Arrows between steps -->
+                <line x1="155" y1="50" x2="155" y2="70" stroke="var(--purple-bd)" stroke-width="2" stroke-dasharray="4 2"/>
+                <line x1="155" y1="110" x2="155" y2="130" stroke="var(--purple-bd)" stroke-width="2" stroke-dasharray="4 2"/>
+                <line x1="155" y1="170" x2="155" y2="188" stroke="var(--purple-bd)" stroke-width="2" stroke-dasharray="4 2"/>
+                <!-- Step 1 -->
+                <rect x="50" y="16" width="210" height="34" rx="8" fill="var(--purple-bg)" stroke="var(--purple-bd)" stroke-width="1.5"/>
+                <text x="155" y="38" text-anchor="middle" font-family="var(--font-sans)" font-size="12" font-weight="600" fill="var(--purple)">Clinical observation &rarr; PICO</text>
+                <!-- Step 2 -->
+                <rect x="50" y="70" width="210" height="40" rx="8" fill="var(--blue-bg)" stroke="var(--blue-bd)" stroke-width="1.5"/>
+                <text x="155" y="87" text-anchor="middle" font-family="var(--font-sans)" font-size="11" font-weight="600" fill="var(--blue)">Study design matching</text>
+                <text x="155" y="102" text-anchor="middle" font-family="var(--font-sans)" font-size="10" fill="var(--blue)" opacity=".8">(cohort / RCT / cross-sectional…)</text>
+                <!-- Step 3 -->
+                <rect x="50" y="130" width="210" height="40" rx="8" fill="var(--green-bg)" stroke="var(--green-bd)" stroke-width="1.5"/>
+                <text x="155" y="147" text-anchor="middle" font-family="var(--font-sans)" font-size="11" font-weight="600" fill="var(--green)">Team tasks &amp; milestones</text>
+                <text x="155" y="162" text-anchor="middle" font-family="var(--font-sans)" font-size="10" fill="var(--green)" opacity=".8">(deadline-aware timeline)</text>
+                <!-- Step 4 -->
+                <rect x="50" y="188" width="210" height="28" rx="8" fill="var(--amber-bg)" stroke="var(--amber-bd)" stroke-width="1.5"/>
+                <text x="155" y="206" text-anchor="middle" font-family="var(--font-sans)" font-size="11" font-weight="600" fill="var(--amber)">Submission / conference</text>
+              </svg>
+              <p style="text-align:center; margin-top:var(--s4); font-family:var(--font-mono); font-size:var(--fs-xs); color:var(--txt-3);">
+                From hunch to hypothesis to submission
+              </p>
+            </div>
+          </figure>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- ── Problem ───────────────────────────────────────────────────────── -->
+    <section id="problem" class="content-sec" aria-labelledby="problem-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">The problem</span>
+          <div class="rule"></div>
+        </div>
+        <div class="two-col">
+          <div class="reveal">
+            <h2 id="problem-heading" style="margin-bottom:var(--s5)">Most research ideas never take off</h2>
+            <div class="prose">
+              <p>Residents and medical students generate good clinical questions daily. But translating a bedside observation into a structured research question, a defensible study design, and a coordinated team effort is a separate skill that is rarely taught explicitly.</p>
+              <p>The result: promising ideas stall at the hypothesis stage. Group texts pile up. Deadlines slip silently during call weeks. Mentors are busy. Co-residents are on different rotations. The research never gets done.</p>
+              <p>Curiosity Clinic provides the scaffolding that turns clinical curiosity into completed work.</p>
+            </div>
+          </div>
+          <div class="reveal">
+            <h2 style="margin-bottom:var(--s5)">The design philosophy</h2>
+            <div class="prose">
+              <p><strong>Simple.</strong> Complex research broken into clear, manageable steps. No methodology expertise required to start.</p>
+              <p><strong>Transparent.</strong> Every decision visible, every step traceable, every document exactly where you left it. Version history saved automatically.</p>
+              <p><strong>Collaborative.</strong> Research thrives in teams. Mentor feedback directly inside the project. Everyone knows what they own and what&rsquo;s next, without anyone having to ask for updates.</p>
+              <p><strong>Deadline-aware.</strong> Conference deadlines pre-loaded. Every milestone mapped from day one. The right task is always in front of you at the right time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Features ──────────────────────────────────────────────────────── -->
+    <section id="features" class="content-sec surface-bg" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Features</span>
+          <div class="rule"></div>
+        </div>
+        <h2 id="features-heading" class="reveal" style="margin-bottom:var(--s7)">From hunch to hypothesis</h2>
+        <div class="two-col">
+          <ul class="feature-list reveal">
+            <li>
+              <span class="feat-icon" aria-hidden="true">&#9998;</span>
+              <div class="feat-text">
+                <h4>Step-by-step PICO builder</h4>
+                <p>Guided framework that turns clinical observations into structured research questions using the time-tested PICO (Population, Intervention, Comparison, Outcome) format.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">&#128218;</span>
+              <div class="feat-text">
+                <h4>Defensible study design matching</h4>
+                <p>Not sure if you need a cohort study or an RCT? The platform matches your research question with appropriate study designs and explains the reasoning. Designs you can defend to your mentor.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">&#9888;</span>
+              <div class="feat-text">
+                <h4>Bias identification</h4>
+                <p>Know exactly where bias could creep in before it does. Selection, information, and confounding bias flagged for each study design.</p>
+              </div>
+            </li>
+          </ul>
+          <ul class="feature-list reveal">
+            <li>
+              <span class="feat-icon" aria-hidden="true">&#128101;</span>
+              <div class="feat-text">
+                <h4>Team task tracking</h4>
+                <p>Assign tasks, track progress, and stay aligned: all on one page. No more chasing updates over group texts. Get mentor feedback directly inside your project.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">&#128197;</span>
+              <div class="feat-text">
+                <h4>Dynamic research timeline</h4>
+                <p>Conference deadlines pre-loaded. Every milestone mapped from day one. The timeline adjusts to call schedule realities and keeps the right task in front of you at the right time.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">&#128190;</span>
+              <div class="feat-text">
+                <h4>Automatic version history</h4>
+                <p>Every version of every document saved automatically. Nothing is lost. Revert, compare, or reference earlier drafts at any time.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Who it's for ───────────────────────────────────────────────────── -->
+    <section id="who" class="content-sec" aria-labelledby="who-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Who it&rsquo;s for</span>
+          <div class="rule"></div>
+        </div>
+        <div class="two-col">
+          <div class="reveal">
+            <h2 id="who-heading" style="margin-bottom:var(--s5)">Built for medical trainees</h2>
+            <div class="prose">
+              <p>Curiosity Clinic is designed for <strong>residents, fellows, and medical students</strong> who have clinical questions and want to turn them into research, but who lack the time, infrastructure, or methodological scaffolding to do so on their own.</p>
+              <p>The platform does not assume prior research experience. It guides first-time researchers through every decision point and provides the vocabulary and frameworks that make their work credible to mentors and reviewers.</p>
+              <p>For <strong>mentors</strong>, Curiosity Clinic reduces the overhead of supervision: review drafts, leave comments, and approve milestones directly inside the project without coordinating over email.</p>
+            </div>
+          </div>
+          <div class="reveal">
+            <div class="metric-cards" style="grid-template-columns: 1fr 1fr;">
+              <div class="metric-card">
+                <p class="metric-label">Monthly members</p>
+                <p class="metric-value">2,000+</p>
+                <p class="metric-desc">Joining during the current development phase.</p>
+              </div>
+              <div class="metric-card">
+                <p class="metric-label">Status</p>
+                <p class="metric-value" style="font-size:var(--fs-lg)">Dev</p>
+                <p class="metric-desc">Active development. Waitlist open at curiosityclinic.co.</p>
+              </div>
+              <div class="metric-card" style="grid-column: 1 / -1;">
+                <p class="metric-label">Core audience</p>
+                <p class="metric-value" style="font-size:var(--fs-base)">Residents &amp; fellows</p>
+                <p class="metric-desc">Also: medical students, research-active attendings, and program directors building research culture.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Links ──────────────────────────────────────────────────────────── -->
+    <section id="links" class="content-sec surface-bg" aria-labelledby="links-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Links</span>
+          <div class="rule"></div>
+        </div>
+        <div class="metric-cards reveal-stagger">
+          <div class="metric-card">
+            <p class="metric-label">Platform</p>
+            <p class="metric-value" style="font-size:var(--fs-sm)">curiosityclinic.co</p>
+            <p class="metric-desc" style="margin-top:var(--s3)">
+              <a href="https://curiosityclinic.co" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Visit &rarr;</a>
+            </p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">Client dashboard</p>
+            <p class="metric-value" style="font-size:var(--fs-sm)">clientdev.curiosityclinic.co</p>
+            <p class="metric-desc" style="margin-top:var(--s3)">
+              <a href="https://clientdev.curiosityclinic.co/dashboard" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Dashboard &rarr;</a>
+            </p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">Status</p>
+            <p class="metric-value" style="font-size:var(--fs-base)">In development</p>
+            <p class="metric-desc">Join the waitlist at curiosityclinic.co to get notified at launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="/" class="footer-name" style="text-decoration:none">Rahul Gaiba, MD</a>
+          <span class="footer-role">Internal Medicine &middot; Bayhealth Medical Center &middot; Dover, DE</span>
+        </div>
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="/">Home</a>
+          <a href="https://curiosityclinic.co" target="_blank" rel="noopener">Curiosity Clinic</a>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2026 Rahul Gaiba &middot; rahulgaibamd.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahul Gaiba, MD · Clinical Toolmaker</title>
+  <meta name="description" content="Rahul Gaiba, MD. Internal medicine physician at Bayhealth Medical Center building open clinical tools and frameworks where evidence and technology intersect.">
+  <meta name="author" content="Rahul Gaiba">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ── Navigation ──────────────────────────────────────────────────────── -->
+  <nav class="site-nav" aria-label="Site navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Rahul Gaiba, MD</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu" role="list">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ── Hero ──────────────────────────────────────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="container">
+        <div class="hero-inner">
+
+          <div class="hero-text reveal">
+            <p class="hero-eyebrow">Internal Medicine &middot; Bayhealth Medical Center &middot; Dover, DE</p>
+            <h1 id="hero-name">Rahul<br>Gaiba, MD</h1>
+            <p class="hero-sub">Building open clinical tools and frameworks where evidence and technology intersect.</p>
+            <div class="hero-actions">
+              <!-- TODO: add cv.pdf to folder to activate download -->
+              <a href="cv.pdf" class="btn btn-primary">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M2.5 14h11v-1.5h-11V14zm5.5-2L3 7l1.1-1.1 2.9 2.85V2h2v6.75L11.9 5.9 13 7 8 12z"/>
+                </svg>
+                Download CV
+              </a>
+              <a href="#contact" class="btn btn-ghost">Get in touch</a>
+            </div>
+          </div>
+
+          <aside class="hero-ident reveal" aria-label="Identifiers">
+            <div class="ident-chip">
+              <span class="dot" style="background:var(--green-bd)"></span>
+              <a href="https://orcid.org/0000-0002-3256-1860" target="_blank" rel="noopener" style="color:inherit">ORCID&nbsp;0000-0002-3256-1860</a>
+            </div>
+            <div class="ident-chip">
+              <span class="dot" style="background:var(--blue-bd)"></span>
+              <a href="https://github.com/rgaiba" target="_blank" rel="noopener" style="color:inherit">github.com/rgaiba</a>
+            </div>
+            <div class="ident-chip">
+              <span class="dot" style="background:var(--amber-bd)"></span>
+              <span>Cardiology fellowship candidate</span>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         PAGE 1 · PROJECTS
+    ═══════════════════════════════════════════════════════════════════════ -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Projects</span>
+          <div class="rule"></div>
+        </div>
+        <h2 id="projects-heading" class="reveal" style="margin-bottom:var(--s7)">Open clinical tools</h2>
+
+        <div class="projects-grid reveal-stagger">
+
+          <!-- NBI -->
+          <article class="project-card" style="--card-accent:var(--blue)">
+            <div class="card-accent-bar"></div>
+            <div class="card-body">
+              <p class="card-eyebrow">Framework &middot; Calculator &middot; AI</p>
+              <h3>Net Beneficial Influence</h3>
+              <p>A 2&times;2 adjudication framework and five-metric calculator for evaluating cooperative human-AI clinical decision-making. Asks not &ldquo;Is AI better?&rdquo; but &ldquo;Does using AI make clinicians better?&rdquo;</p>
+              <div class="card-stats">
+                <span class="card-stat">DOI&nbsp;10.5281/zenodo.20043914</span>
+                <span class="card-stat">MIT + CC BY 4.0</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://nbi.rahulgaibamd.com" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Live Calculator</a>
+                <a href="/nbi" class="btn btn-ghost btn-sm">Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- STEMI Fast -->
+          <article class="project-card" style="--card-accent:var(--red)">
+            <div class="card-accent-bar"></div>
+            <div class="card-body">
+              <p class="card-eyebrow">Quality Improvement &middot; Dashboard</p>
+              <h3>STEMI Fast</h3>
+              <p>A real-time dashboard and interval calculator for STEMI ischemic time tracking: from first medical contact to device activation. Built to help cath lab teams reduce FMC-to-balloon time.</p>
+              <div class="card-stats">
+                <span class="card-stat">FMC-to-device</span>
+                <span class="card-stat">QI tool</span>
+              </div>
+              <div class="card-actions">
+                <!-- TODO: set href to live dashboard URL when deployed -->
+                <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Dashboard</a>
+                <a href="/stemi-fast" class="btn btn-ghost btn-sm">Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cardiology Trial Match -->
+          <article class="project-card" style="--card-accent:var(--green)">
+            <div class="card-accent-bar"></div>
+            <div class="card-body">
+              <p class="card-eyebrow">Evidence-Based Medicine &middot; EBM Tool</p>
+              <h3>Cardiology Trial Match</h3>
+              <p>Browser-based educational tool matching patient profiles against 39 landmark cardiology trials across heart failure, atrial fibrillation, and valvular disease. All evaluation runs in-browser: no PHI transmitted.</p>
+              <div class="card-stats">
+                <span class="card-stat">39 trials</span>
+                <span class="card-stat">DOI&nbsp;10.5281/zenodo.19803459</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://cardiologytrialmatch.org" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Launch Tool</a>
+                <a href="/clinical-trials-match" class="btn btn-ghost btn-sm">Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Curiosity Clinic -->
+          <article class="project-card" style="--card-accent:var(--purple)">
+            <div class="card-accent-bar"></div>
+            <div class="card-body">
+              <p class="card-eyebrow">Research Platform &middot; SaaS</p>
+              <h3>Curiosity Clinic</h3>
+              <p>A structured research platform for residents and medical students: from clinical observation to complete study plan. PICO framework builder, study design matching, team task tracking, and conference-deadline-aware timelines.</p>
+              <div class="card-stats">
+                <span class="card-stat">2,000+ monthly members</span>
+                <span class="card-stat">In development</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://curiosityclinic.co" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Platform</a>
+                <a href="/curiosity-clinic" class="btn btn-ghost btn-sm">Details</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Academic output sub-section -->
+        <div style="margin-top:var(--s9)">
+          <div class="sec-label reveal">
+            <div class="bar"></div>
+            <span class="text">Research output</span>
+            <div class="rule"></div>
+          </div>
+
+          <!-- Open tools & frameworks ────────────────────────────────────── -->
+          <p style="font-family:var(--font-mono);font-size:var(--fs-xs);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--txt-3);margin:0 0 var(--s4)">Open tools &amp; frameworks</p>
+          <div class="record-list" style="margin-bottom:var(--s7)">
+
+            <div class="record-item reveal" style="--item-accent:var(--blue)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>The Net Beneficial Influence Framework: Quantifying Cooperative Human-AI Decision-Making</h4>
+                <p class="record-meta">
+                  Gaiba R. &middot; Version 1.0 &middot; Zenodo &middot; 2026<br>
+                  <a href="https://doi.org/10.5281/zenodo.20043914" target="_blank" rel="noopener">doi.org/10.5281/zenodo.20043914</a>
+                </p>
+              </div>
+              <span class="status-tag status-pub">Published</span>
+            </div>
+
+            <div class="record-item reveal" style="--item-accent:var(--green)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>Cardiology Trial Match: an interactive tool for matching patient profiles against landmark cardiology trial criteria</h4>
+                <p class="record-meta">
+                  Gaiba R. &middot; Version 1.0.0 &middot; Zenodo &middot; 2026<br>
+                  <a href="https://doi.org/10.5281/zenodo.19803459" target="_blank" rel="noopener">doi.org/10.5281/zenodo.19803459</a>
+                </p>
+              </div>
+              <span class="status-tag status-pub">Published</span>
+            </div>
+
+            <div class="record-item reveal" style="--item-accent:var(--red)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>STEMI Fast: First Medical Contact to Device Time Dashboard for Primary PCI Quality Improvement</h4>
+                <p class="record-meta">
+                  Gaiba R. &middot; Bayhealth Medical Center &middot; 2026
+                </p>
+              </div>
+              <span class="status-tag status-prep">In preparation</span>
+            </div>
+
+          </div>
+
+          <!-- Peer-reviewed abstracts & posters ───────────────────────────── -->
+          <p style="font-family:var(--font-mono);font-size:var(--fs-xs);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--txt-3);margin:0 0 var(--s4)">Peer-reviewed abstracts &amp; posters</p>
+          <div class="record-list" style="margin-bottom:var(--s7)">
+
+            <div class="record-item reveal" style="--item-accent:var(--navy)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>Reverse takotsubo cardiomyopathy masquerading as an acute coronary syndrome</h4>
+                <p class="record-meta">Gaiba R, Boyer B, Jacob D. &middot; <em>J Am Coll Cardiol.</em> 2021 May 11;77(18_Supplement_1):2972</p>
+              </div>
+              <span class="status-tag status-pub">JACC 2021</span>
+            </div>
+
+            <div class="record-item reveal" style="--item-accent:var(--navy)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>PCI provides costly mortality reductions for breast cancer patients: Propensity score and machine learning augmented nationally representative case-control study of 30 million+ hospitalizations</h4>
+                <p class="record-meta">Monlezun D, Gaiba R, et al. &middot; <em>J Am Coll Cardiol.</em> 2020 Mar;75(11_Supplement_1):3625</p>
+              </div>
+              <span class="status-tag status-pub">JACC 2020</span>
+            </div>
+
+            <div class="record-item reveal" style="--item-accent:var(--navy)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>CRT-101.02 PCI provides costly mortality reductions for colon cancer patients: Propensity score and machine learning supported nationally representative case-control study of 30+ million hospitalizations</h4>
+                <p class="record-meta">Monlezun DJ, Folivi M, Palaskas N, Lopez-Mattei J, Kim P, Chauhan S, Hoang K, Gaiba R, et al. &middot; <em>J Am Coll Cardiol.</em> 2020</p>
+              </div>
+              <span class="status-tag status-pub">JACC 2020</span>
+            </div>
+
+            <div class="record-item reveal" style="--item-accent:var(--navy)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>Impella versus medical management reduces mortality preferentially by primary malignancy without affecting cost: Propensity score and machine learning augmented nationally representative case-control study of over 30 million hospitalizations</h4>
+                <p class="record-meta">Monlezun DJ, Grable C, Hoang K, <strong>Gaiba R</strong>, Chauhan S, Hostetter L, Thomason N, Jacob R, Palaskas N, Iliescu CA. &middot; SCAI Scientific Sessions 2020</p>
+              </div>
+              <span class="status-tag status-pub">SCAI 2020</span>
+            </div>
+
+            <div class="record-item reveal" style="--item-accent:var(--navy)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>Culprit versus multi-vessel PCI preferentially reduces mortality while increasing cost by primary malignancy for STEMI: Propensity score and machine learning supported nationally representative case-control study of 30 million+ hospitalizations</h4>
+                <p class="record-meta">Monlezun DJ, Grable C, Hoang K, Gaiba R, Chauhan S, Hostetter L, Thomason N, Jacob R, Palaskas N, Cilingiroglu M, Marmagkiolis K. &middot; SCAI Scientific Sessions 2020</p>
+              </div>
+              <span class="status-tag status-pub">SCAI 2020</span>
+            </div>
+
+            <div class="record-item reveal" style="--item-accent:var(--navy)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>Embolic stroke after embolization of artero-venous malformation (AVM): An unfortunate complication</h4>
+                <p class="record-meta">Hussain A, Gaiba R, Finkel J. &middot; Drexel Discovery Day 2020</p>
+              </div>
+              <span class="status-tag status-pub">Abstract</span>
+            </div>
+
+            <div class="record-item reveal" style="--item-accent:var(--navy)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>A rare cause of NSTEMI in atrial fibrillation</h4>
+                <p class="record-meta">Ashish K, Lau HC, Gaiba R, Lashner M. &middot; Drexel Discovery Day 2020</p>
+              </div>
+              <span class="status-tag status-pub">Abstract</span>
+            </div>
+
+          </div>
+
+          <!-- Case reports ─────────────────────────────────────────────────── -->
+          <p style="font-family:var(--font-mono);font-size:var(--fs-xs);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--txt-3);margin:0 0 var(--s4)">Case reports</p>
+          <div class="record-list">
+
+            <div class="record-item reveal" style="--item-accent:var(--purple)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>Pulmonary cryptococcosis complicating interstitial lung disease in a patient with systemic lupus erythematosus</h4>
+                <p class="record-meta">
+                  Gaiba R, O'Neill E, Lakshmi S. &middot; <em>BMJ Case Reports CP</em> &middot; 2019<br>
+                  <a href="https://casereports.bmj.com" target="_blank" rel="noopener">casereports.bmj.com</a>
+                </p>
+              </div>
+              <span class="status-tag status-pub">Published</span>
+            </div>
+
+            <div class="record-item reveal" style="--item-accent:var(--purple)">
+              <div class="record-bar"></div>
+              <div class="record-content">
+                <h4>Reverse takotsubo cardiomyopathy masquerading as an acute coronary syndrome</h4>
+                <p class="record-meta">Gaiba R, Boyer B, Jacob D.</p>
+              </div>
+              <span class="status-tag status-sub">Under review</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         PAGE 2 · EXPERIENCE
+    ═══════════════════════════════════════════════════════════════════════ -->
+    <section id="experience" class="surface-bg" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Experience</span>
+          <div class="rule"></div>
+        </div>
+        <h2 id="exp-heading" class="reveal" style="margin-bottom:var(--s7)">Clinical &amp; research</h2>
+
+        <div class="cv-timeline reveal-stagger">
+
+          <!-- Bayhealth Medical Center (current) ───────────────────────────── -->
+          <article class="cv-entry">
+            <div class="cv-date">
+              <span class="cv-date-range">2022 &ndash;<br>Present</span>
+              <span class="cv-date-current">Current</span>
+            </div>
+            <div class="cv-content">
+              <h3 class="cv-role">Internal Medicine Physician</h3>
+              <p class="cv-org">Bayhealth Medical Center</p>
+              <p class="cv-loc">Dover, Delaware, USA</p>
+              <div class="cv-body">
+                <p>Inpatient internal medicine with a focus on cardiology and quality improvement. Developing open clinical tools deployed to the department, including a STEMI ischemic time dashboard, a human-AI decision-making framework, and a landmark cardiology trial matcher for bedside evidence translation.</p>
+              </div>
+              <div class="cv-tags">
+                <span class="cv-tag">Internal Medicine</span>
+                <span class="cv-tag">Cardiology</span>
+                <span class="cv-tag">Quality Improvement</span>
+                <span class="cv-tag">Clinical Tooling</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Crozer Chester Medical Center ─────────────────────────────────── -->
+          <article class="cv-entry">
+            <div class="cv-date">
+              <span class="cv-date-range">Jun 2019 &ndash;<br>Jun 2022</span>
+            </div>
+            <div class="cv-content">
+              <h3 class="cv-role">Internal Medicine Resident <span style="font-weight:400;color:var(--txt-3)">&middot; Chief Resident (2021&ndash;22)</span></h3>
+              <p class="cv-org">Crozer Chester Medical Center &middot; Drexel University College of Medicine</p>
+              <p class="cv-loc">Upland, Pennsylvania, USA</p>
+              <div class="cv-body">
+                <p>Three-year categorical internal medicine residency at an academic community program. Promoted to Chief Resident in the final year, leading resident scheduling, quality improvement initiatives, and scholarly activity programming for the department.</p>
+                <p>Published peer-reviewed abstracts at ACC and SCAI scientific sessions on propensity score and machine learning studies in onco-cardiology. Contributed to QI projects addressing heart failure documentation, SGLT2i/GLP-1 utilization in clinical ASCVD, cancer screening gaps, and 90-day readmission trends.</p>
+                <p><strong>Awards:</strong> Best Intern, PGY-1 (2019&ndash;20) &middot; Outstanding Resident in a Teaching Role, PGY-2 (2020&ndash;21) &middot; Outstanding Resident in a Teaching Role, PGY-3 (2021&ndash;22)</p>
+              </div>
+              <div class="cv-tags">
+                <span class="cv-tag">Chief Resident</span>
+                <span class="cv-tag">Internal Medicine</span>
+                <span class="cv-tag">Onco-Cardiology</span>
+                <span class="cv-tag">Quality Improvement</span>
+                <span class="cv-tag">Teaching</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- USF Clinical Observer ─────────────────────────────────────────── -->
+          <article class="cv-entry">
+            <div class="cv-date">
+              <span class="cv-date-range">Aug 2018</span>
+            </div>
+            <div class="cv-content">
+              <h3 class="cv-role">Clinical Observer</h3>
+              <p class="cv-org">Division of Infectious Diseases, University of South Florida College of Medicine</p>
+              <p class="cv-loc">Tampa, Florida, USA</p>
+              <div class="cv-body">
+                <p>Clinical observership in the Division of Infectious Diseases, gaining exposure to complex infectious disease management and academic clinical workflows at a major academic medical center.</p>
+              </div>
+              <div class="cv-tags">
+                <span class="cv-tag">Infectious Diseases</span>
+                <span class="cv-tag">Academic Medicine</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         PAGE 3 · EDUCATION
+    ═══════════════════════════════════════════════════════════════════════ -->
+    <section id="education" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Education</span>
+          <div class="rule"></div>
+        </div>
+        <h2 id="edu-heading" class="reveal" style="margin-bottom:var(--s7)">Academic training</h2>
+
+        <div class="cv-timeline reveal-stagger">
+
+          <!-- MBBS ────────────────────────────────────────────────────────── -->
+          <article class="cv-entry">
+            <div class="cv-date">
+              <span class="cv-date-range">Aug 2010 &ndash;<br>Jan 2017</span>
+            </div>
+            <div class="cv-content">
+              <h3 class="cv-degree">Bachelor of Medicine &amp; Bachelor of Surgery (MBBS)</h3>
+              <p class="cv-org">Mysore Medical College and Research Institute</p>
+              <p class="cv-loc">Karnataka, India</p>
+              <div class="cv-body">
+                <p>Six-year integrated undergraduate medical program encompassing pre-clinical, para-clinical, and clinical training. Core rotations in internal medicine, surgery, obstetrics &amp; gynaecology, paediatrics, and community medicine.</p>
+              </div>
+              <span class="cv-credential">MBBS</span>
+            </div>
+          </article>
+
+          <!-- Certificate: System Science and Obesity ──────────────────────── -->
+          <article class="cv-entry">
+            <div class="cv-date">
+              <span class="cv-date-range">Coursera</span>
+            </div>
+            <div class="cv-content">
+              <h3 class="cv-degree">System Science and Obesity</h3>
+              <p class="cv-org">Johns Hopkins University &middot; Coursera</p>
+              <p class="cv-loc">Online</p>
+              <div class="cv-body">
+                <p>Systems science methods applied to population-level obesity, complex adaptive systems, agent-based modeling, and policy levers in public health.</p>
+              </div>
+              <span class="cv-credential">Certificate</span>
+            </div>
+          </article>
+
+          <!-- Certificate: Business Models for Innovative Care ───────────── -->
+          <article class="cv-entry">
+            <div class="cv-date">
+              <span class="cv-date-range">Coursera</span>
+            </div>
+            <div class="cv-content">
+              <h3 class="cv-degree">Business Models for Innovative Care of Older People</h3>
+              <p class="cv-org">University of Copenhagen &amp; Copenhagen Business School &middot; Coursera</p>
+              <p class="cv-loc">Online</p>
+              <div class="cv-body">
+                <p>Innovation and business model design in geriatric care, value creation in elder care systems, integrated care models, and healthcare entrepreneurship in the context of an aging population.</p>
+              </div>
+              <span class="cv-credential">Certificate</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════════════
+         PAGE 4 · CONTACT
+    ═══════════════════════════════════════════════════════════════════════ -->
+    <section id="contact" class="surface-bg" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Contact</span>
+          <div class="rule"></div>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="reveal">
+            <h2 id="contact-heading" style="margin-bottom:var(--s5)">Get in touch</h2>
+            <p class="prose" style="margin-bottom:var(--s6)">
+              Open to cardiology fellowship discussions, research collaborations, and clinical tool development. The fastest path is email.
+            </p>
+            <!-- TODO: replace with real email address -->
+            <a href="mailto:rahulgaiba@gmail.com" class="btn btn-primary">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 2h-11A1.5 1.5 0 001 3.5v9A1.5 1.5 0 002.5 14h11a1.5 1.5 0 001.5-1.5v-9A1.5 1.5 0 0013.5 2zM2.5 3.5h11l-5.5 4-5.5-4zm11 9h-11V5.25l5.5 4 5.5-4V12.5z"/>
+              </svg>
+              Send email
+            </a>
+          </div>
+
+          <div class="reveal">
+            <div class="contact-links-grid">
+
+              <!-- Email -->
+              <!-- TODO: replace href with real email -->
+              <a href="mailto:rahulgaiba@gmail.com" class="contact-link-card">
+                <span class="contact-link-label">Email</span>
+                <span class="contact-link-value">rahulgaiba@gmail.com</span><!-- TODO: real email -->
+              </a>
+
+              <!-- ORCID -->
+              <a href="https://orcid.org/0000-0002-3256-1860" class="contact-link-card" target="_blank" rel="noopener">
+                <span class="contact-link-label">ORCID</span>
+                <span class="contact-link-value">0000-0002-3256-1860</span>
+              </a>
+
+              <!-- GitHub -->
+              <a href="https://github.com/rgaiba" class="contact-link-card" target="_blank" rel="noopener">
+                <span class="contact-link-label">GitHub</span>
+                <span class="contact-link-value">github.com/rgaiba</span>
+              </a>
+
+              <!-- LinkedIn -->
+              <!-- TODO: replace href and value with real LinkedIn handle -->
+              <a href="https://linkedin.com/in/" class="contact-link-card" target="_blank" rel="noopener">
+                <span class="contact-link-label">LinkedIn</span>
+                <span class="contact-link-value">[Handle]</span><!-- TODO -->
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────── -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-name">Rahul Gaiba, MD</span>
+          <span class="footer-role">Internal Medicine &middot; Bayhealth Medical Center &middot; Dover, DE</span>
+        </div>
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2026 Rahul Gaiba &middot; Deployed on Cloudflare Pages &middot; rahulgaibamd.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

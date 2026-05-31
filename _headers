@@ -1,0 +1,16 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/nbi
+  Cache-Control: public, max-age=3600
+
+/stemi-fast
+  Cache-Control: public, max-age=3600
+
+/clinical-trials-match
+  Cache-Control: public, max-age=3600
+
+/curiosity-clinic
+  Cache-Control: public, max-age=3600

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardiology Trial Match · Rahul Gaiba, MD</title>
+  <meta name="description" content="Cardiology Trial Match: browser-based educational EBM tool matching patient profiles against 39 landmark cardiology trials. No PHI transmitted. all evaluation runs in-browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root {
+      --accent:    var(--green);
+      --accent-bg: var(--green-bg);
+      --accent-bd: var(--green-bd);
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <nav class="site-nav" aria-label="Site navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">&larr; Rahul Gaiba, MD</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu" role="list">
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#trial-library">Trial library</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#links">Links</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ── Hero ──────────────────────────────────────────────────────────── -->
+    <header class="project-hero">
+      <div class="container">
+        <div class="project-hero-inner">
+          <div class="project-hero-text reveal">
+            <div class="project-type-badge">Evidence-Based Medicine &middot; EBM Tool</div>
+            <h1>Cardiology<br>Trial Match</h1>
+            <p class="lead">Browser-based educational tool that matches de-identified patient profiles against 39 landmark cardiology trials across heart failure, atrial fibrillation, and valvular disease. Understand how well your patient resembles the population that produced the evidence you're applying.</p>
+            <div class="hero-actions">
+              <a href="https://cardiologytrialmatch.org" class="btn btn-primary" target="_blank" rel="noopener">Launch Tool &rarr;</a>
+              <a href="https://doi.org/10.5281/zenodo.19803459" class="btn btn-ghost" target="_blank" rel="noopener">DOI &middot; Zenodo</a>
+              <a href="https://github.com/rgaiba/cardio-trial-matcher" class="btn btn-outline" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+
+          <!-- Trial library summary illustration -->
+          <figure class="project-hero-fig reveal" aria-label="Trial library summary">
+            <div style="background:var(--surface); border:1px solid var(--border-soft); border-radius:var(--r-lg); padding:var(--s5) var(--s6); box-shadow:var(--sh); max-width:380px; width:100%;">
+              <p style="font-family:var(--font-mono); font-size:var(--fs-xs); font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--txt-3); margin-bottom:var(--s5);">Trial library &middot; v1.0</p>
+              <!-- Bar chart of trial counts by topic -->
+              <svg viewBox="0 0 320 140" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;" aria-hidden="true">
+                <!-- Bars -->
+                <rect x="30"  y="28" width="76" height="72" rx="4" fill="var(--green-bg)" stroke="var(--green-bd)" stroke-width="1.5"/>
+                <rect x="130" y="56" width="76" height="44" rx="4" fill="var(--blue-bg)"  stroke="var(--blue-bd)"  stroke-width="1.5"/>
+                <rect x="230" y="72" width="60" height="28" rx="4" fill="var(--amber-bg)" stroke="var(--amber-bd)" stroke-width="1.5"/>
+                <!-- Count labels -->
+                <text x="68"  y="20" text-anchor="middle" font-family="var(--font-mono)" font-size="18" font-weight="800" fill="var(--green)">17</text>
+                <text x="168" y="48" text-anchor="middle" font-family="var(--font-mono)" font-size="18" font-weight="800" fill="var(--blue)">13</text>
+                <text x="260" y="64" text-anchor="middle" font-family="var(--font-mono)" font-size="18" font-weight="800" fill="var(--amber)">9</text>
+                <!-- Labels -->
+                <text x="68"  y="118" text-anchor="middle" font-family="var(--font-sans)" font-size="10" fill="var(--txt-3)" font-weight="500">Heart failure</text>
+                <text x="168" y="118" text-anchor="middle" font-family="var(--font-sans)" font-size="10" fill="var(--txt-3)" font-weight="500">Atrial fibrillation</text>
+                <text x="260" y="118" text-anchor="middle" font-family="var(--font-sans)" font-size="10" fill="var(--txt-3)" font-weight="500">Valvular</text>
+              </svg>
+              <p style="text-align:center; margin-top:var(--s4); font-family:var(--font-mono); font-size:var(--fs-xs); color:var(--txt-3);">
+                39 trials &middot; 3 topics &middot; 8 groups
+              </p>
+            </div>
+          </figure>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- ── How it works ──────────────────────────────────────────────────── -->
+    <section id="how-it-works" class="content-sec" aria-labelledby="hiw-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">How it works</span>
+          <div class="rule"></div>
+        </div>
+        <div class="two-col">
+          <div class="reveal">
+            <h2 id="hiw-heading" style="margin-bottom:var(--s5)">Patient input model</h2>
+            <div class="prose">
+              <p>The patient form accepts only <strong>de-identified clinical variables</strong>: NYHA class, LVEF, NT-proBNP, eGFR, systolic BP, heart rate, QRS duration, electrolytes, rhythm, comorbidities, recent hospitalizations, and current GDMT.</p>
+              <p>Any field left blank is treated as <code>unknown</code>: not as failing. This means a partial record still produces useful results; it just reduces certainty.</p>
+            </div>
+          </div>
+          <div class="reveal">
+            <h2 style="margin-bottom:var(--s5)">Criterion evaluators</h2>
+            <div class="prose">
+              <p>Each trial criterion is a structured object referencing a named evaluator function. Evaluators return one of three values: <strong>met</strong>, <strong>not_met</strong>, or <strong>unknown</strong> (missing input).</p>
+              <p>Reusable evaluators handle common checks (<code>ageGte</code>, <code>lvefLte</code>, <code>egfrLt</code>, <code>sbpLt</code>, <code>onMed</code>, etc.); trial-specific evaluators handle composite biomarker rules like the PARADIGM-HF NT-proBNP threshold logic.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Match status explanation -->
+        <div class="metric-cards reveal-stagger mt-7">
+          <div class="metric-card" style="--accent:var(--green)">
+            <p class="metric-label" style="color:var(--green)">Eligible</p>
+            <p class="metric-value" style="font-size:var(--fs-base); color:var(--green)">All criteria met</p>
+            <p class="metric-desc">Every inclusion criterion met; no exclusion triggered; no unknowns.</p>
+          </div>
+          <div class="metric-card" style="--accent:var(--amber)">
+            <p class="metric-label" style="color:var(--amber)">Partial match</p>
+            <p class="metric-value" style="font-size:var(--fs-base); color:var(--amber)">Some criteria met</p>
+            <p class="metric-desc">Some inclusion criteria met or unknown; no exclusion triggered.</p>
+          </div>
+          <div class="metric-card" style="--accent:var(--red)">
+            <p class="metric-label" style="color:var(--red)">Excluded</p>
+            <p class="metric-value" style="font-size:var(--fs-base); color:var(--red)">Exclusion triggered</p>
+            <p class="metric-desc">At least one exclusion criterion met, or every inclusion criterion explicitly not met.</p>
+          </div>
+          <div class="metric-card" style="--accent:var(--line)">
+            <p class="metric-label" style="color:var(--txt-3)">Insufficient data</p>
+            <p class="metric-value" style="font-size:var(--fs-base); color:var(--txt-3)">Too many unknowns</p>
+            <p class="metric-desc">Too many criteria are unknown to determine eligibility. Enter more variables.</p>
+          </div>
+        </div>
+
+        <div class="prose reveal mt-6">
+          <p><strong>NNT caveat:</strong> When a trial is anything other than 100% eligible, the trial card notes that <em>&ldquo;NNT increases when trial results are applied to lower-risk populations.&rdquo;</em> The published NNT applies to the trial population; patients who differ, especially toward lower baseline risk, typically have higher NNTs in practice.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Trial library ──────────────────────────────────────────────────── -->
+    <section id="trial-library" class="content-sec surface-bg" aria-labelledby="lib-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Trial library</span>
+          <div class="rule"></div>
+        </div>
+        <h2 id="lib-heading" class="reveal" style="margin-bottom:var(--s7)">39 trials &middot; 3 topics &middot; 8 groups</h2>
+        <div class="two-col">
+          <ul class="feature-list reveal">
+            <li>
+              <span class="feat-icon" style="font-size:13px; font-weight:800; font-family:var(--font-mono); color:var(--green)">HF</span>
+              <div class="feat-text">
+                <h4>Heart failure: 17 trials, 4 groups</h4>
+                <p>HFrEF foundational therapy (CONSENSUS, MERIT-HF, RALES, CHARM…), SGLT2i / novel agents (EMPEROR-Reduced, DAPA-HF…), HFpEF (EMPEROR-Preserved, DELIVER…), and device therapy (MADIT-II, SCD-HeFT, RAFT…).</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon" style="font-size:12px; font-weight:800; font-family:var(--font-mono); color:var(--blue)">AF</span>
+              <div class="feat-text">
+                <h4>Atrial fibrillation: 13 trials, 3 groups</h4>
+                <p>Anticoagulation (RE-LY, ROCKET-AF, ARISTOTLE, ENGAGE AF…), rhythm control (EAST-AFNET 4, CABANA, AFFIRM…), and rate control trials.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon" style="font-size:11px; font-weight:800; font-family:var(--font-mono); color:var(--amber)">VHD</span>
+              <div class="feat-text">
+                <h4>Valvular disease: 9 trials, 2 groups</h4>
+                <p>TAVR landmark trials (PARTNER 3, Evolut Low Risk, NOTION, SURTAVI…) and mitral intervention trials. Coronary artery disease topic scaffolded for future expansion.</p>
+              </div>
+            </li>
+          </ul>
+          <div class="reveal">
+            <h3 style="margin-bottom:var(--s5)">Visualizations</h3>
+            <div class="prose">
+              <p><strong>Match-strength bar chart</strong> at the top of results: all trials sorted by best fit, color-coded by status. Click a bar to jump to that trial&rsquo;s card.</p>
+              <p><strong>Per-trial radar chart:</strong> each axis is one inclusion or exclusion criterion. Fills the outer ring when met, drops to center when not met, sits at the midpoint for unknowns.</p>
+              <p><strong>Race composition bar:</strong> minimalist stacked bar for each trial&rsquo;s enrolled population. Trials where the original publication did not report race show a striped placeholder with explanatory text.</p>
+              <p><strong>Status filter chips:</strong> the four status counts at the top of the results panel act as toggles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Privacy ────────────────────────────────────────────────────────── -->
+    <section id="privacy" class="content-sec" aria-labelledby="privacy-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Privacy &amp; HIPAA</span>
+          <div class="rule"></div>
+        </div>
+        <div class="two-col">
+          <div class="reveal">
+            <h2 id="privacy-heading" style="margin-bottom:var(--s5)">Designed outside HIPAA scope</h2>
+            <div class="prose">
+              <p>The tool is designed to operate <strong>outside the scope of HIPAA</strong> by never accepting, storing, or transmitting protected health information.</p>
+              <p><strong>No PHI fields</strong>: the form accepts only de-identified clinical variables (NYHA class, LVEF, NT-proBNP, eGFR, medications, comorbidities). No name, MRN, date of birth, address, or any of the 18 HIPAA identifiers.</p>
+              <p><strong>No backend</strong>: the site is a static page hosted on GitHub Pages. There is no server that receives, processes, or logs patient inputs. All evaluation runs in the browser.</p>
+              <p><strong>No persistence</strong>: patient inputs live only in browser memory for the session. Closing the tab discards everything.</p>
+            </div>
+          </div>
+          <div class="reveal">
+            <h2 style="margin-bottom:var(--s5)">For institutional use</h2>
+            <div class="prose">
+              <p>If your hospital, residency program, or health system is considering embedding this tool in a clinical-education workflow, the above design means there is <strong>no PHI handling that requires a Business Associate Agreement</strong>.</p>
+              <p>However, your institution&rsquo;s privacy or compliance office may still want to review the tool independently. The complete source code, deployment configuration, and analytics provider (GoatCounter: no cookies, no IP storage) are all open and inspectable.</p>
+              <p><em>Important:</em> This tool is for <strong>education</strong>, not for clinical decision support in named patients. When in doubt, use hypothetical or de-identified examples.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Links ──────────────────────────────────────────────────────────── -->
+    <section id="links" class="content-sec surface-bg" aria-labelledby="links-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Links</span>
+          <div class="rule"></div>
+        </div>
+        <div class="metric-cards reveal-stagger">
+          <div class="metric-card">
+            <p class="metric-label">Live tool</p>
+            <p class="metric-value" style="font-size:var(--fs-sm)">cardiologytrialmatch.org</p>
+            <p class="metric-desc" style="margin-top:var(--s3)">
+              <a href="https://cardiologytrialmatch.org" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Launch &rarr;</a>
+            </p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">Archived release</p>
+            <p class="metric-value" style="font-size:var(--fs-xs)">10.5281/zenodo.19803459</p>
+            <p class="metric-desc" style="margin-top:var(--s3)">
+              <a href="https://doi.org/10.5281/zenodo.19803459" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Zenodo &rarr;</a>
+            </p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">Source code</p>
+            <p class="metric-value" style="font-size:var(--fs-sm)">rgaiba/cardio-trial-matcher</p>
+            <p class="metric-desc" style="margin-top:var(--s3)">
+              <a href="https://github.com/rgaiba/cardio-trial-matcher" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">GitHub &rarr;</a>
+            </p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">Trial list</p>
+            <p class="metric-value" style="font-size:var(--fs-base)">TRIALS.md</p>
+            <p class="metric-desc" style="margin-top:var(--s3)">
+              <a href="https://github.com/rgaiba/cardio-trial-matcher/blob/main/TRIALS.md" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">View &rarr;</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="/" class="footer-name" style="text-decoration:none">Rahul Gaiba, MD</a>
+          <span class="footer-role">Internal Medicine &middot; Bayhealth Medical Center &middot; Dover, DE</span>
+        </div>
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="/">Home</a>
+          <a href="https://cardiologytrialmatch.org" target="_blank" rel="noopener">Live Tool</a>
+          <a href="https://github.com/rgaiba/cardio-trial-matcher" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2026 Rahul Gaiba &middot; <a href="https://doi.org/10.5281/zenodo.19803459" target="_blank" rel="noopener" style="color:inherit">doi.org/10.5281/zenodo.19803459</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

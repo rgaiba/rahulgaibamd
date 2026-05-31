@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Net Beneficial Influence · Rahul Gaiba, MD</title>
+  <meta name="description" content="The NBI Framework: a 2×2 adjudication matrix and five-metric calculator for evaluating cooperative human-AI clinical decision-making.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root {
+      --accent:    var(--blue);
+      --accent-bg: var(--blue-bg);
+      --accent-bd: var(--blue-bd);
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <nav class="site-nav" aria-label="Site navigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">&larr; Rahul Gaiba, MD</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu" role="list">
+        <li><a href="#framework">Framework</a></li>
+        <li><a href="#metrics">Metrics</a></li>
+        <li><a href="#calculator">Calculator</a></li>
+        <li><a href="#links">Links</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ── Hero ──────────────────────────────────────────────────────────── -->
+    <header class="project-hero">
+      <div class="container">
+        <div class="project-hero-inner">
+          <div class="project-hero-text reveal">
+            <div class="project-type-badge">Framework &middot; Calculator &middot; AI</div>
+            <h1>Net Beneficial<br>Influence</h1>
+            <p class="lead">A 2&times;2 adjudication framework and five-metric interactive calculator for evaluating cooperative human-AI clinical decision-making. Asks not &ldquo;Is AI better than clinicians?&rdquo; but &ldquo;Does using AI make clinicians better?&rdquo;</p>
+            <div class="hero-actions">
+              <a href="https://nbi.rahulgaibamd.com" class="btn btn-primary" target="_blank" rel="noopener">Live Calculator &rarr;</a>
+              <a href="https://doi.org/10.5281/zenodo.20043914" class="btn btn-ghost" target="_blank" rel="noopener">DOI &middot; Zenodo</a>
+              <a href="https://github.com/rgaiba/nbi-framework" class="btn btn-outline" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+
+          <!-- Central illustration: 2×2 adjudication matrix -->
+          <figure class="project-hero-fig reveal" aria-label="NBI 2×2 adjudication matrix">
+            <div class="matrix-fig">
+              <div class="matrix-grid">
+                <!-- Row 0: corner + column headers -->
+                <div class="mh" style="background:transparent !important; border:none"></div>
+                <div class="mh">&Delta;D = 1<br><span style="font-weight:400;opacity:.75">Changed</span></div>
+                <div class="mh">&Delta;D = 0<br><span style="font-weight:400;opacity:.75">Unchanged</span></div>
+                <!-- Row 1: Initially wrong -->
+                <div class="ml">D<sub style="font-size:8px">i</sub> &ne; R<br>Initially<br>wrong</div>
+                <div class="mc cell-b">
+                  <span class="mc-letter">B</span>
+                  <span class="mc-name">Beneficial<br>change</span>
+                </div>
+                <div class="mc cell-ir">
+                  <span class="mc-letter">IR</span>
+                  <span class="mc-name">Inappropriate<br>resistance</span>
+                </div>
+                <!-- Row 2: Initially right -->
+                <div class="ml">D<sub style="font-size:8px">i</sub> = R<br>Initially<br>right</div>
+                <div class="mc cell-h">
+                  <span class="mc-letter">H</span>
+                  <span class="mc-name">Harmful<br>change</span>
+                </div>
+                <div class="mc cell-ar">
+                  <span class="mc-letter">AR</span>
+                  <span class="mc-name">Appropriate<br>resistance</span>
+                </div>
+              </div>
+              <p class="matrix-caption">Figure 1 &middot; NBI 2&times;2 adjudication matrix</p>
+            </div>
+          </figure>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- ── Framework ─────────────────────────────────────────────────────── -->
+    <section id="framework" class="content-sec" aria-labelledby="framework-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Framework</span>
+          <div class="rule"></div>
+        </div>
+        <div class="two-col">
+          <div class="reveal">
+            <h2 id="framework-heading" style="margin-bottom:var(--s5)">The clinical problem</h2>
+            <div class="prose">
+              <p>Current AI evaluation methods ask, <em>&ldquo;Is AI better than clinicians?&rdquo;</em> While necessary, this is not sufficient. An accurate AI does not translate directly into improved diagnostic accuracy unless clinicians use it and change their decisions as a result.</p>
+              <p>Clinical decisions are implicitly Bayesian. AI is one input among many. Biases <em>for and against</em> AI have both been documented, and delivering the benefits of higher AI accuracy depends on baseline clinician accuracy and patterns of AI utilization.</p>
+              <p>The NBI framework reframes the question: <strong>&ldquo;Does using AI make clinicians better?&rdquo;</strong> Only cases where AI and clinician initially <em>disagree</em> offer incremental accuracy gains, so only those cases enter the calculation.</p>
+            </div>
+          </div>
+          <div class="reveal">
+            <h2 style="margin-bottom:var(--s5)">The adjudication logic</h2>
+            <div class="prose">
+              <p>Each disagreement case is adjudicated by a 2&times;2 matrix crossing the direction of decision change (&Delta;D) against the initial clinician accuracy relative to a reference standard (R):</p>
+              <p><strong>B (Beneficial change)</strong>: AI prompted a correction when the clinician was initially wrong.</p>
+              <p><strong>H (Harmful change)</strong>: AI prompted an error when the clinician was initially right.</p>
+              <p><strong>IR (Inappropriate resistance)</strong>: Clinician stayed wrong despite correct AI input.</p>
+              <p><strong>AR (Appropriate resistance)</strong>: Clinician correctly ignored wrong AI input.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Metrics ────────────────────────────────────────────────────────── -->
+    <section id="metrics" class="content-sec surface-bg" aria-labelledby="metrics-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Five metrics</span>
+          <div class="rule"></div>
+        </div>
+        <h2 id="metrics-heading" class="reveal" style="margin-bottom:var(--s6)">Explainable outputs</h2>
+
+        <div class="reveal" style="overflow-x:auto; border-radius:var(--r-lg); box-shadow:var(--sh-sm); border:1px solid var(--border-soft);">
+          <table class="metrics-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Formula</th>
+                <th>Interpretation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>NBI</td>
+                <td class="formula-cell">(B &minus; H) / N<sub>disagree</sub> &times; 100</td>
+                <td class="desc-cell">Net beneficial influence, primary outcome. Positive = net benefit; negative = net harm.</td>
+              </tr>
+              <tr>
+                <td>AIR</td>
+                <td class="formula-cell">B / (B + H)</td>
+                <td class="desc-cell">Appropriate Influence Ratio. Quality of decision changes, proportion that were beneficial.</td>
+              </tr>
+              <tr>
+                <td>ECR</td>
+                <td class="formula-cell">B / (B + IR) &times; 100</td>
+                <td class="desc-cell">Error Correction Rate. Of cases where AI could have helped, how often it did.</td>
+              </tr>
+              <tr>
+                <td>EIR</td>
+                <td class="formula-cell">H / (H + AR) &times; 100</td>
+                <td class="desc-cell">Error Induction Rate. Of cases where AI could have harmed, how often it did.</td>
+              </tr>
+              <tr>
+                <td>DIR</td>
+                <td class="formula-cell">(B + H) / N<sub>disagree</sub> &times; 100</td>
+                <td class="desc-cell">Decision Influence Rate. Overall rate of AI-driven decision change in disagreement cases.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="metric-cards reveal-stagger mt-6">
+          <div class="metric-card">
+            <p class="metric-label">Confidence intervals</p>
+            <p class="metric-value" style="font-size:var(--fs-lg)">Wilson&nbsp;/ Multinomial</p>
+            <p class="metric-desc">Wilson score for proportion metrics; multinomial-difference variance for NBI. All 95% CIs.</p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">Input modes</p>
+            <p class="metric-value" style="font-size:var(--fs-lg)">3</p>
+            <p class="metric-desc">Definitions view, per-case row entry (with CSV upload), and direct count entry.</p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">Dependencies</p>
+            <p class="metric-value" style="font-size:var(--fs-lg)">Zero</p>
+            <p class="metric-desc">No runtime dependencies beyond React 18. Fonts are self-hosted. Works fully offline.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Calculator ─────────────────────────────────────────────────────── -->
+    <section id="calculator" class="content-sec" aria-labelledby="calc-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Calculator</span>
+          <div class="rule"></div>
+        </div>
+        <div class="two-col">
+          <div class="reveal">
+            <h2 id="calc-heading" style="margin-bottom:var(--s5)">Two views</h2>
+            <div class="prose">
+              <p>The site has two views: <strong>Calculator</strong> (the default) and <strong>About</strong>.</p>
+              <p>The Calculator dashboard recomputes all five metrics live as inputs change. Each metric shows its value, 95% confidence interval, and a static interpretation note. An adjudication matrix detail panel is available via toggle.</p>
+              <p>The About view illustrates four signature patterns, combinations of high/low clinician trust and high/low AI accuracy, that produce characteristic NBI profiles, plus a limitations section.</p>
+            </div>
+          </div>
+          <ul class="feature-list reveal">
+            <li>
+              <span class="feat-icon" aria-hidden="true">&#9654;</span>
+              <div class="feat-text">
+                <h4>Per-case entry</h4>
+                <p>Add cases one row at a time (D<sub>i</sub>, A, D<sub>f</sub>, R, all binary 0/1). Each row auto-classifies into B, H, IR, or AR. CSV upload supported.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">&#x2116;</span>
+              <div class="feat-text">
+                <h4>Direct count entry</h4>
+                <p>Set the four cell counts (B, H, IR, AR) directly. Includes random sample generation and reset buttons.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">&#128196;</span>
+              <div class="feat-text">
+                <h4>Definitions mode</h4>
+                <p>Variable definitions, the adjudication matrix structure, and a collapsible formulae section with all five metric definitions.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Technical ──────────────────────────────────────────────────────── -->
+    <section class="content-sec surface-bg" aria-labelledby="tech-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Technical</span>
+          <div class="rule"></div>
+        </div>
+        <div class="two-col">
+          <div class="reveal">
+            <h2 id="tech-heading" style="margin-bottom:var(--s5)">Architecture</h2>
+            <div class="prose">
+              <p>Built with <strong>Vite + React 18</strong>, no runtime dependencies beyond React. Fonts (Source Serif 4, DM Sans, JetBrains Mono) are bundled via <code>@fontsource</code> so the deployed site has zero external network dependencies.</p>
+              <p>Core math is isolated in <code>src/lib/nbi.js</code>, pure functions with no UI coupling. The adjudication logic, all five metrics, and confidence interval calculations are independently testable.</p>
+              <p>Continuous deployment to GitHub Pages via GitHub Actions. Every push to <code>main</code> triggers a build and publishes to the custom domain via <code>public/CNAME</code>.</p>
+            </div>
+          </div>
+          <div class="reveal">
+            <h2 style="margin-bottom:var(--s5)">Citation</h2>
+            <div class="prose">
+              <p>If you use this framework or calculator, please cite:</p>
+            </div>
+            <div style="margin-top:var(--s4); background:var(--surface-3); border:1px solid var(--border-soft); border-radius:var(--r); padding:var(--s4) var(--s5);">
+              <p style="font-family:var(--font-mono); font-size:var(--fs-xs); color:var(--txt-2); line-height:1.7;">
+                Gaiba, R. <em>The Net Beneficial Influence Framework: Quantifying Cooperative Human-AI Decision-Making.</em> Version 1.0. Zenodo. 2026.<br>
+                <a href="https://doi.org/10.5281/zenodo.20043914" target="_blank" rel="noopener" style="color:var(--accent)">https://doi.org/10.5281/zenodo.20043914</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Links ──────────────────────────────────────────────────────────── -->
+    <section id="links" class="content-sec" aria-labelledby="links-heading">
+      <div class="container">
+        <div class="sec-label reveal">
+          <div class="bar"></div>
+          <span class="text">Links</span>
+          <div class="rule"></div>
+        </div>
+        <div class="metric-cards reveal-stagger">
+          <div class="metric-card">
+            <p class="metric-label">Live calculator</p>
+            <p class="metric-value" style="font-size:var(--fs-base)">nbi.rahulgaibamd.com</p>
+            <p class="metric-desc" style="margin-top:var(--s3)">
+              <a href="https://nbi.rahulgaibamd.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open &rarr;</a>
+            </p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">Archived release</p>
+            <p class="metric-value" style="font-size:var(--fs-xs)">10.5281/zenodo.20043914</p>
+            <p class="metric-desc" style="margin-top:var(--s3)">
+              <a href="https://doi.org/10.5281/zenodo.20043914" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View on Zenodo &rarr;</a>
+            </p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">Source code</p>
+            <p class="metric-value" style="font-size:var(--fs-base)">rgaiba/nbi-framework</p>
+            <p class="metric-desc" style="margin-top:var(--s3)">
+              <a href="https://github.com/rgaiba/nbi-framework" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">GitHub &rarr;</a>
+            </p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-label">License</p>
+            <p class="metric-value" style="font-size:var(--fs-base)">MIT + CC BY 4.0</p>
+            <p class="metric-desc">Code: MIT. Methodology &amp; written content: CC BY 4.0. Attribute when using the framework.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="/" class="footer-name" style="text-decoration:none">Rahul Gaiba, MD</a>
+          <span class="footer-role">Internal Medicine &middot; Bayhealth Medical Center &middot; Dover, DE</span>
+        </div>
+        <nav class="footer-links" aria-label="Footer links">
+          <a href="/">Home</a>
+          <a href="https://nbi.rahulgaibamd.com" target="_blank" rel="noopener">Live Calculator</a>
+          <a href="https://github.com/rgaiba/nbi-framework" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2026 Rahul Gaiba &middot; <a href="https://doi.org/10.5281/zenodo.20043914" target="_blank" rel="noopener" style="color:inherit">doi.org/10.5281/zenodo.20043914</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
